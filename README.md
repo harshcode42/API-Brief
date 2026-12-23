@@ -114,7 +114,9 @@ Enter your preferred news topic when prompted.
 
 **Harshwardhan Suryavanshi**
 
-GitHub: [@harshcode42](https://github.com/harshcode42)
+## Repository
+
+**https://github.com/harshcode42/API-Brief**
 
 ## License
 
